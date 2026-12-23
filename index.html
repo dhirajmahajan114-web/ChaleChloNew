@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover curated holidays and memorable travel experiences with ChaloChale.">
+    <title>ChaloChale - Discover Your Next Journey</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="home-page">
+    <nav class="navbar navbar-expand-lg sticky-top" aria-label="Main navigation">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html"><span class="brand-mark"><i class="fa-solid fa-plane-departure"></i></span>ChaloChale</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="mainMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="destinations.html">Destinations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
+                    <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="auth-actions d-flex gap-2 ms-lg-3 mt-3 mt-lg-0"><a href="login.html" class="btn btn-outline-primary px-3">Login</a><a href="signup.html" class="btn btn-primary px-3">Sign up</a></div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <div id="travelCarousel" class="carousel slide hero-carousel" data-bs-ride="carousel" data-bs-interval="5500">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#travelCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#travelCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#travelCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="images/beache.jpg" class="d-block w-100 carousel-image" alt="Sunlit beach and blue ocean">
+                    <div class="carousel-caption">
+                        <div class="hero-kicker"><i class="fa-solid fa-location-dot"></i> Go where you feel alive</div>
+                        <h1>Find your next escape</h1>
+                        <p>Thoughtfully curated journeys, beautiful stays, and unforgettable moments across India and beyond.</p>
+                        <a href="destinations.html" class="btn btn-warning px-4 py-3">Explore destinations <i class="fa-solid fa-arrow-right ms-2"></i></a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="images/mountain.jpg" class="d-block w-100 carousel-image" alt="Mountain landscape">
+                    <div class="carousel-caption">
+                        <div class="hero-kicker"><i class="fa-solid fa-mountain-sun"></i> Adventure awaits</div>
+                        <h2>Take the scenic route</h2>
+                        <p>From alpine trails to hidden villages, discover trips made for the curious traveler.</p>
+                        <a href="packages.html" class="btn btn-primary px-4 py-3">View packages <i class="fa-solid fa-arrow-right ms-2"></i></a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="images/city.jfif" class="d-block w-100 carousel-image" alt="City destination">
+                    <div class="carousel-caption">
+                        <div class="hero-kicker"><i class="fa-solid fa-earth-asia"></i> Culture, food and stories</div>
+                        <h2>Travel beyond the guidebook</h2>
+                        <p>Plan a seamless getaway with expert support and handpicked local experiences.</p>
+                        <a href="booking.html" class="btn btn-warning px-4 py-3">Plan your trip <i class="fa-solid fa-arrow-right ms-2"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <form class="hero-search" id="tripSearch">
+            <div class="search-intro d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+                <div><span class="search-label">PLAN YOUR NEXT GETAWAY</span><div class="fw-bold">Where will your story take you?</div></div>
+                <span class="search-note"><i class="fa-solid fa-sparkles me-1"></i>Curated for you</span>
+            </div>
+            <div class="row g-2 align-items-center">
+                <div class="col-md-4 search-field"><i class="fa-solid fa-location-dot"></i><select id="tripDestination" class="form-select" aria-label="Choose a destination"><option value="" selected>Anywhere in the world</option><option>Goa</option><option>Manali</option><option>Jaipur</option><option>Kerala</option><option>Bali</option><option>Paris</option><option>Swiss Alps</option><option>Dubai</option><option>Maldives</option><option>Istanbul</option></select></div>
+                <div class="col-md-3 search-field"><i class="fa-solid fa-calendar-days"></i><input id="tripDate" class="form-control" type="date" aria-label="Preferred travel date"></div>
+                <div class="col-md-3 search-field"><i class="fa-solid fa-user-group"></i><select id="tripTravelers" class="form-select" aria-label="Number of travelers"><option value="1">1 Traveler</option><option value="2" selected>2 Travelers</option><option value="3">3 Travelers</option><option value="4">4+ Travelers</option></select></div>
+                <div class="col-md-2 d-grid"><button class="btn btn-primary py-3" type="submit"><i class="fa-solid fa-magnifying-glass me-2"></i>Find trips</button></div>
+            </div>
+        </form>
+
+        <section class="trust-strip" aria-label="ChaloChale travel highlights">
+            <div class="container">
+                <div class="row g-3 text-center">
+                    <div class="col-4"><div class="trust-stat"><strong>25+</strong><span>destinations</span></div></div>
+                    <div class="col-4"><div class="trust-stat"><strong>10k+</strong><span>happy travelers</span></div></div>
+                    <div class="col-4"><div class="trust-stat"><strong>4.9/5</strong><span>guest rating</span></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-space">
+            <div class="container">
+                <div class="section-heading reveal"><span class="eyebrow">Why ChaloChale</span><h2>Everything you need for a better journey</h2><p>Simple planning, trusted partners, and support at every step.</p></div>
+                <div class="row g-4">
+                    <div class="col-md-4 reveal"><div class="feature-card"><div class="feature-icon"><i class="fa-solid fa-tags"></i></div><h5 class="fw-bold">Honest, best prices</h5><p class="text-secondary mb-0">Clear package pricing with no hidden surprises. We find the right experience for your budget.</p></div></div>
+                    <div class="col-md-4 reveal"><div class="feature-card"><div class="feature-icon"><i class="fa-solid fa-headset"></i></div><h5 class="fw-bold">Support around the clock</h5><p class="text-secondary mb-0">Friendly travel experts are available whenever you need help planning or traveling.</p></div></div>
+                    <div class="col-md-4 reveal"><div class="feature-card"><div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div><h5 class="fw-bold">Safe and secure</h5><p class="text-secondary mb-0">Verified stays, trusted transport, and secure booking give you confidence from the start.</p></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-space travel-styles-section">
+            <div class="container">
+                <div class="section-heading reveal"><span class="eyebrow">Travel your way</span><h2>What kind of escape are you craving?</h2><p>Start with a feeling. We’ll help you find the place.</p></div>
+                <div class="row g-3">
+                    <div class="col-6 col-lg-3 reveal"><a class="travel-style-card style-beach" href="packages.html?category=beach"><span class="style-icon"><i class="fa-solid fa-umbrella-beach"></i></span><span class="style-title">Beach days</span><span class="style-caption">Slow down by the sea</span><i class="fa-solid fa-arrow-up-right-from-square style-arrow"></i></a></div>
+                    <div class="col-6 col-lg-3 reveal"><a class="travel-style-card style-nature" href="packages.html?category=nature"><span class="style-icon"><i class="fa-solid fa-mountain-sun"></i></span><span class="style-title">Wild escapes</span><span class="style-caption">Find your open sky</span><i class="fa-solid fa-arrow-up-right-from-square style-arrow"></i></a></div>
+                    <div class="col-6 col-lg-3 reveal"><a class="travel-style-card style-culture" href="packages.html?category=culture"><span class="style-icon"><i class="fa-solid fa-landmark"></i></span><span class="style-title">Culture trips</span><span class="style-caption">Get lost in the story</span><i class="fa-solid fa-arrow-up-right-from-square style-arrow"></i></a></div>
+                    <div class="col-6 col-lg-3 reveal"><a class="travel-style-card style-custom" href="booking.html"><span class="style-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></span><span class="style-title">Make it yours</span><span class="style-caption">Build a custom journey</span><i class="fa-solid fa-arrow-up-right-from-square style-arrow"></i></a></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-space bg-light">
+            <div class="container">
+                <div class="section-heading reveal"><span class="eyebrow">The world, waiting</span><h2>Destinations travelers love</h2><p>Find a place that matches your mood, from coastlines to royal cities.</p></div>
+                <div class="row g-4">
+                    <div class="col-md-4 reveal"><article class="destination-card"><img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=900&q=82" alt="Taj Mahal in Agra"><div class="card-body"><div class="destination-meta"><span><i class="fa-solid fa-location-dot me-1"></i> Uttar Pradesh, India</span><span class="stars" aria-label="5 out of 5 stars">★★★★★</span></div><h4 class="fw-bold mt-3">Agra</h4><p class="text-secondary">Walk through Mughal history and witness the timeless beauty of the Taj Mahal.</p><a class="btn btn-outline-primary w-100" href="destinations.html">Explore Agra <i class="fa-solid fa-arrow-right ms-1"></i></a></div></article></div>
+                    <div class="col-md-4 reveal"><article class="destination-card"><img src="images/beache.jpg" alt="Goa beach"><div class="card-body"><div class="destination-meta"><span><i class="fa-solid fa-location-dot me-1"></i> Goa, India</span><span class="stars" aria-label="5 out of 5 stars">★★★★★</span></div><h4 class="fw-bold mt-3">Goa</h4><p class="text-secondary">Sunset beaches, energetic evenings, hidden cafes, and relaxed coastal living.</p><a class="btn btn-outline-primary w-100" href="destinations.html">Explore Goa <i class="fa-solid fa-arrow-right ms-1"></i></a></div></article></div>
+                    <div class="col-md-4 reveal"><article class="destination-card"><img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=900&q=82" alt="Palace in Jaipur"><div class="card-body"><div class="destination-meta"><span><i class="fa-solid fa-location-dot me-1"></i> Rajasthan, India</span><span class="stars" aria-label="5 out of 5 stars">★★★★★</span></div><h4 class="fw-bold mt-3">Jaipur</h4><p class="text-secondary">Explore royal palaces, colorful bazaars, and the rich heritage of Rajasthan.</p><a class="btn btn-outline-primary w-100" href="destinations.html">Explore Jaipur <i class="fa-solid fa-arrow-right ms-1"></i></a></div></article></div>
+                </div>
+                <div class="text-center mt-4"><a class="btn btn-primary px-4 py-3" href="destinations.html">Explore all destinations <i class="fa-solid fa-arrow-right ms-2"></i></a></div>
+            </div>
+        </section>
+
+        <section class="section-space">
+            <div class="container">
+                <div class="section-heading reveal"><span class="eyebrow">Handpicked trips</span><h2>Little details. Big memories.</h2><p>Explore traveler favorites, thoughtfully planned from arrival to the journey home.</p></div>
+                <div class="row g-4">
+                    <div class="col-md-4 reveal"><article class="package-card home-package-card"><div class="package-image-wrap"><img src="images/beache.jpg" alt="Goa beach getaway"><span class="package-badge">Bestseller</span><button class="package-favorite" type="button" aria-label="Save Goa Beach Escape" aria-pressed="false"><i class="fa-regular fa-heart" aria-hidden="true"></i></button></div><div class="card-body"><div class="package-meta"><span><i class="fa-solid fa-clock me-1"></i>5 days / 4 nights</span><span class="badge text-bg-primary">Beach</span></div><h3 class="h4 fw-bold mt-3">Goa Beach Escape</h3><p class="text-secondary">Beachfront stay, sightseeing, and a sunset cruise.</p><div class="d-flex align-items-end justify-content-between mt-4"><div><small class="text-secondary">Starting at</small><div class="package-price">₹15,999</div></div><button class="btn btn-primary package-book-button" data-bs-toggle="modal" data-bs-target="#bookingModal" data-package-name="Goa Beach Escape">Book now</button></div></div></article></div>
+                    <div class="col-md-4 reveal"><article class="package-card home-package-card featured"><div class="package-image-wrap"><img src="images/mountain.jpg" alt="Mountain adventure in Manali"><span class="package-badge">Traveler favorite</span><button class="package-favorite" type="button" aria-label="Save Manali Adventure" aria-pressed="false"><i class="fa-regular fa-heart" aria-hidden="true"></i></button></div><div class="card-body"><div class="package-meta"><span><i class="fa-solid fa-clock me-1"></i>6 days / 5 nights</span><span class="badge text-bg-success">Nature</span></div><h3 class="h4 fw-bold mt-3">Manali Adventure</h3><p class="text-secondary">Mountain trails, local meals, and scenic transport.</p><div class="d-flex align-items-end justify-content-between mt-4"><div><small class="text-secondary">Starting at</small><div class="package-price">₹18,499</div></div><button class="btn btn-primary package-book-button" data-bs-toggle="modal" data-bs-target="#bookingModal" data-package-name="Manali Adventure">Book now</button></div></div></article></div>
+                    <div class="col-md-4 reveal"><article class="package-card home-package-card"><div class="package-image-wrap"><img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=900&q=82" alt="Kerala backwater boat trip"><span class="package-badge">Slow travel</span><button class="package-favorite" type="button" aria-label="Save Kerala Backwaters" aria-pressed="false"><i class="fa-regular fa-heart" aria-hidden="true"></i></button></div><div class="card-body"><div class="package-meta"><span><i class="fa-solid fa-clock me-1"></i>4 days / 3 nights</span><span class="badge text-bg-success">Nature</span></div><h3 class="h4 fw-bold mt-3">Kerala Backwaters</h3><p class="text-secondary">Houseboat cruise, wellness stay, and village tour.</p><div class="d-flex align-items-end justify-content-between mt-4"><div><small class="text-secondary">Starting at</small><div class="package-price">₹12,999</div></div><button class="btn btn-primary package-book-button" data-bs-toggle="modal" data-bs-target="#bookingModal" data-package-name="Kerala Backwaters">Book now</button></div></div></article></div>
+                </div>
+                <div class="text-center mt-5"><a href="packages.html" class="btn btn-outline-primary px-4 py-3">See all travel packages <i class="fa-solid fa-arrow-right ms-2"></i></a></div>
+            </div>
+        </section>
+
+        <section class="section-space bg-light">
+            <div class="container">
+                <div class="row g-4 align-items-stretch">
+                    <div class="col-md-4 reveal"><div class="testimonial-card"><div class="stars mb-3">★★★★★</div><p class="text-secondary">“The entire Goa trip was planned beautifully. Every booking was smooth and the support team was always helpful.”</p><div class="fw-bold">Priya Shah</div><small class="text-secondary">Goa, India</small></div></div>
+                    <div class="col-md-4 reveal"><div class="testimonial-card"><div class="stars mb-3">★★★★★</div><p class="text-secondary">“Manali felt effortless. Our guide knew all the best spots, and our stay was even better than the photos.”</p><div class="fw-bold">Rahul Mehta</div><small class="text-secondary">Manali, India</small></div></div>
+                    <div class="col-md-4 reveal"><div class="testimonial-card"><div class="stars mb-3">★★★★★</div><p class="text-secondary">“A perfect family getaway to Kerala. The houseboat experience is one we will remember for years.”</p><div class="fw-bold">Neha Kapoor</div><small class="text-secondary">Kerala, India</small></div></div>
+                </div>
+            </div>
+        </section>
+
+        <div class="modal fade" id="bookingModal" tabindex="-1" aria-labelledby="bookingModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content">
+                <div class="modal-header px-4 pt-4"><h4 class="modal-title fw-bold" id="bookingModalLabel">Book your trip</h4><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+                <div class="modal-body p-4">
+                    <div id="bookingSuccess" class="alert alert-success d-none" role="alert"><i class="fa-solid fa-circle-check me-2"></i>Your request has been received. Our travel expert will contact you soon.</div>
+                    <form data-booking-form>
+                        <input type="hidden" id="bookingPackage">
+                        <div class="row g-3">
+                            <div class="col-md-6"><label class="form-label" for="bookingName">Full name<span class="required-star" aria-hidden="true">*</span></label><input id="bookingName" class="form-control" type="text" required></div>
+                            <div class="col-md-6"><label class="form-label" for="bookingEmail">Email address<span class="required-star" aria-hidden="true">*</span></label><input id="bookingEmail" class="form-control" type="email" required></div>
+                            <div class="col-md-6"><label class="form-label" for="bookingPhone">Phone number<span class="required-star" aria-hidden="true">*</span></label><input id="bookingPhone" class="form-control" type="tel" required></div>
+                            <div class="col-md-6"><label class="form-label" for="bookingPeople">Travelers<span class="required-star" aria-hidden="true">*</span></label><input id="bookingPeople" class="form-control" type="number" min="1" value="2" required></div>
+                            <div class="col-12"><label class="form-label" for="bookingDate">Preferred date<span class="required-star" aria-hidden="true">*</span></label><input id="bookingDate" class="form-control" type="date" required></div>
+                            <div class="col-12"><label class="form-label" for="bookingMessage">Message</label><textarea id="bookingMessage" class="form-control" rows="3" placeholder="Tell us about any special requests"></textarea></div>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100 py-3 mt-4">Send booking request</button>
+                    </form>
+                </div>
+            </div></div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-5"><h5 class="fw-bold"><span class="brand-mark"><i class="fa-solid fa-plane-departure"></i></span> ChaloChale</h5><p class="mt-3 pe-lg-5">Thoughtful journeys and memorable travel experiences, designed around you.</p><p class="footer-tagline mb-0"><i class="fa-solid fa-location-dot me-2"></i>Go somewhere that moves you.</p></div>
+                <div class="col-6 col-lg-2"><h5 class="fw-bold">Explore</h5><ul class="list-unstyled mt-3 footer-links"><li class="mb-2"><a href="destinations.html">Destinations</a></li><li class="mb-2"><a href="packages.html">Packages</a></li><li><a href="booking.html">Plan a trip</a></li></ul></div>
+                <div class="col-6 col-lg-2"><h5 class="fw-bold">Company</h5><ul class="list-unstyled mt-3 footer-links"><li class="mb-2"><a href="about.html">Our story</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+                <div class="col-lg-3"><h5 class="fw-bold">Follow the journey</h5><p class="mt-3">Travel inspiration, stories, and places worth dreaming about.</p><nav class="footer-socials" aria-label="Follow ChaloChale on social media"><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a></nav></div>
+            </div>
+            <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between gap-2"><small>&copy; 2026 ChaloChale. All rights reserved.</small><small>Made for memorable journeys <i class="fa-solid fa-heart footer-heart" aria-hidden="true"></i></small></div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

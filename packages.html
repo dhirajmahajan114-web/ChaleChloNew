@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse curated ChaloChale travel packages around India and the world.">
+    <title>Travel Packages | ChaloChale</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html"><span class="brand-mark"><i class="fa-solid fa-plane-departure"></i></span>ChaloChale</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="mainMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="destinations.html">Destinations</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="packages.html">Packages</a></li>
+                    <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="auth-actions d-flex gap-2 ms-lg-3 mt-3 mt-lg-0"><a href="login.html" class="btn btn-outline-primary px-3">Login</a><a href="signup.html" class="btn btn-primary px-3">Sign up</a></div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <header class="page-hero text-center">
+            <div class="container">
+                <span class="eyebrow text-primary fw-bold">CURATED EXPERIENCES</span>
+                <h1>Find your kind of getaway</h1>
+                <p class="lead text-secondary">Explore handpicked trips from quick escapes to once-in-a-lifetime adventures.</p>
+                <div class="package-highlights d-flex flex-wrap justify-content-center gap-4 mt-4">
+                    <span><i class="fa-solid fa-circle-check text-primary me-2"></i>Handpicked stays</span>
+                    <span><i class="fa-solid fa-headset text-primary me-2"></i>Travel support</span>
+                    <span><i class="fa-solid fa-wallet text-primary me-2"></i>Transparent prices</span>
+                </div>
+            </div>
+        </header>
+
+        <section class="section-space pt-5">
+            <div class="container">
+                <div class="package-toolbar mb-4">
+                    <div class="row g-3 align-items-center">
+                        <div class="col-lg-5">
+                            <label class="visually-hidden" for="packageSearch">Search packages</label>
+                            <div class="package-search"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><input id="packageSearch" class="form-control" type="search" placeholder="Search a destination or experience"></div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="d-flex flex-wrap gap-2 package-filters" role="group" aria-label="Filter packages">
+                                <button class="btn btn-primary package-filter active" type="button" data-filter="all" aria-pressed="true">All trips</button>
+                                <button class="btn btn-outline-primary package-filter" type="button" data-filter="beach" aria-pressed="false">Beach</button>
+                                <button class="btn btn-outline-primary package-filter" type="button" data-filter="nature" aria-pressed="false">Nature</button>
+                                <button class="btn btn-outline-primary package-filter" type="button" data-filter="culture" aria-pressed="false">Culture</button>
+                            </div>
+                        </div>
+                        <div class="col-lg-3">
+                            <label class="visually-hidden" for="packageSort">Sort packages</label>
+                            <select class="form-select" id="packageSort">
+                                <option value="featured">Sort: Recommended</option>
+                                <option value="price-low">Price: Low to high</option>
+                                <option value="price-high">Price: High to low</option>
+                                <option value="duration">Duration: Short to long</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <p class="text-secondary mb-0" id="packageCount" aria-live="polite">Showing 10 trips</p>
+                    <button class="btn btn-link p-0 text-decoration-none" id="clearPackageFilters" type="button">Clear filters</button>
+                </div>
+                <div class="row g-4" id="packageGrid">
+                    <div class="col-md-6 col-lg-4 package-item reveal" data-category="beach" data-price="15999" data-duration="5" data-search="goa beach escape india cruise">
+                        <article class="package-card package-listing-card">
+                            <div class="package-image-wrap"><img src="images/beache.jpg" alt="Sunny beach in Goa"><span class="package-badge">Bestseller</span><button class="package-favorite" type="button" aria-label="Save Goa Beach Escape" aria-pressed="false"><i class="fa-regular fa-heart"></i></button></div>
+                            <div class="card-body"><div class="package-meta"><span><i class="fa-regular fa-clock me-1"></i>5 days / 4 nights</span><span class="badge text-bg-primary">Beach</span></div><h3 class="h4 fw-bold mt-3">Goa Beach Escape</h3><p class="text-secondary">Sunset cruise, beach time and a relaxed coastal stay.</p><details class="package-details"><summary>What's included</summary><p>4 nights stay, daily breakfast, airport transfers and guided North Goa tour.</p></details><div class="package-card-bottom"><div><small class="text-secondary">From / person</small><div class="package-price">₹15,999</div></div><a class="btn btn-primary" href="booking.html?package=Goa%20Beach%20Escape">Choose trip</a></div></div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-4 package-item reveal" data-category="nature" data-price="18499" data-duration="6" data-search="manali himachal adventure mountains india">
+                        <article class="package-card package-listing-card featured">
+                            <div class="package-image-wrap"><img src="images/mountain.jpg" alt="Snow-covered Himalayan mountains"><span class="package-badge">Traveler favorite</span><button class="package-favorite" type="button" aria-label="Save Manali Adventure" aria-pressed="false"><i class="fa-regular fa-heart"></i></button></div>
+                            <div class="card-body"><div class="package-meta"><span><i class="fa-regular fa-clock me-1"></i>6 days / 5 nights</span><span class="badge text-bg-success">Nature</span></div><h3 class="h4 fw-bold mt-3">Manali Adventure</h3><p class="text-secondary">Mountain trails, local cuisine and a cozy alpine stay.</p><details class="package-details"><summary>What's included</summary><p>5 nights stay, breakfast and dinner, transfers and a guided Solang Valley day.</p></details><div class="package-card-bottom"><div><small class="text-secondary">From / person</small><div class="package-price">₹18,499</div></div><a class="btn btn-primary" href="booking.html?package=Manali%20Adventure">Choose trip</a></div></div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-4 package-item reveal" data-category="nature" data-price="12999" data-duration="4" data-search="kerala alleppey backwaters houseboat india">
+                        <article class="package-card package-listing-card">
+                            <div class="package-image-wrap"><img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=900&q=82" alt="Kerala backwaters and greenery"><span class="package-badge">Slow travel</span><button class="package-favorite" type="button" aria-label="Save Kerala Backwaters" aria-pressed="false"><i class="fa-regular fa-heart"></i></button></div>
+                            <div class="card-body"><div class="package-meta"><span><i class="fa-regular fa-clock me-1"></i>4 days / 3 nights</span><span class="badge text-bg-success">Nature</span></div><h3 class="h4 fw-bold mt-3">Kerala Backwaters</h3><p class="text-secondary">A houseboat cruise, lush scenery and a restorative stay.</p><details class="package-details"><summary>What's included</summary><p>Backwater resort, one-night houseboat, meals and private local transfers.</p></details><div class="package-card-bottom"><div><small class="text-secondary">From / person</small><div class="package-price">₹12,999</div></div><a class="btn btn-primary" href="booking.html?package=Kerala%20Backwaters">Choose trip</a></div></div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-4 package-item reveal" data-category="beach" data-price="45999" data-duration="6" data-search="bali indonesia island beach temples">
+                        <article class="package-card package-listing-card">
+                            <div class="package-image-wrap"><img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=82" alt="Bali temple surrounded by tropical greenery"><span class="package-badge">Island escape</span><button class="package-favorite" type="button" aria-label="Save Bali Island Escape" aria-pressed="false"><i class="fa-regular fa-heart"></i></button></div>
+                            <div class="card-body"><div class="package-meta"><span><i class="fa-regular fa-clock me-1"></i>6 days / 5 nights</span><span class="badge text-bg-primary">Beach</span></div><h3 class="h4 fw-bold mt-3">Bali Island Escape</h3><p class="text-secondary">Temple visits, tropical beaches and a private island stay.</p><details class="package-details"><summary>What's included</summary><p>5 nights stay, breakfast, airport pickup and two guided island excursions.</p></details><div class="package-card-bottom"><div><small class="text-secondary">From / person</small><div class="package-price">₹45,999</div></div><a class="btn btn-primary" href="booking.html?package=Bali%20Island%20Escape">Choose trip</a></div></div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-4 package-item reveal" data-category="culture" data-price="62999" data-duration="7" data-search="paris france europe city culture art">
+                        <article class="package-card package-listing-card">
+                            <div class="package-image-wrap"><img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=900&q=82" alt="Eiffel Tower in Paris"><span class="package-badge">City break</span><button class="package-favorite" type="button" aria-label="Save Paris City & Culture" aria-pressed="false"><i class="fa-regular fa-heart"></i></button></div>
+                            <div class="card-body"><div class="package-meta"><span><i class="fa-regular fa-clock me-1"></i>7 days / 6 nights</span><span class="badge text-bg-warning">Culture</span></div><h3 class="h4 fw-bold mt-3">Paris City &amp; Culture</h3><p class="text-secondary">Iconic landmarks, neighborhood walks and French flavors.</p><details class="package-details"><summary>What's included</summary><p>Central hotel, breakfast, city pass and a guided historic district walk.</p></details><div class="package-card-bottom"><div><small class="text-secondary">From / person</small><div class="package-price">₹62,999</div></div><a class="btn btn-primary" href="booking.html?package=Paris%20City%20and%20Culture">Choose trip</a></div></div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-4 package-item reveal" data-category="nature" data-price="54999" data-duration="6" data-search="switzerland swiss alps mountains europe nature">
+                        <article class="package-card package-listing-card">
+                            <div class="package-image-wrap"><img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=900&q=82" alt="Swiss mountain range and lake"><span class="package-badge">Alpine views</span><button class="package-favorite" type="button" aria-label="Save Swiss Alps Discovery" aria-pressed="false"><i class="fa-regular fa-heart"></i></button></div>
+                            <div class="card-body"><div class="package-meta"><span><i class="fa-regular fa-clock me-1"></i>6 days / 5 nights</span><span class="badge text-bg-success">Nature</span></div><h3 class="h4 fw-bold mt-3">Swiss Alps Discovery</h3><p class="text-secondary">Mountain railways, lakeside villages and panoramic views.</p><details class="package-details"><summary>What's included</summary><p>5 nights stay, Swiss travel pass, breakfast and a guided alpine excursion.</p></details><div class="package-card-bottom"><div><small class="text-secondary">From / person</small><div class="package-price">₹54,999</div></div><a class="btn btn-primary" href="booking.html?package=Swiss%20Alps%20Discovery">Choose trip</a></div></div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-4 package-item reveal" data-category="culture" data-price="38999" data-duration="5" data-search="dubai uae city desert culture">
+                        <article class="package-card package-listing-card">
+                            <div class="package-image-wrap"><img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=82" alt="Dubai skyline at dusk"><span class="package-badge">City &amp; desert</span><button class="package-favorite" type="button" aria-label="Save Dubai Highlights" aria-pressed="false"><i class="fa-regular fa-heart"></i></button></div>
+                            <div class="card-body"><div class="package-meta"><span><i class="fa-regular fa-clock me-1"></i>5 days / 4 nights</span><span class="badge text-bg-warning">Culture</span></div><h3 class="h4 fw-bold mt-3">Dubai Highlights</h3><p class="text-secondary">Modern landmarks, old souks and a desert evening safari.</p><details class="package-details"><summary>What's included</summary><p>4 nights stay, breakfast, city tour, desert safari and return airport transfers.</p></details><div class="package-card-bottom"><div><small class="text-secondary">From / person</small><div class="package-price">₹38,999</div></div><a class="btn btn-primary" href="booking.html?package=Dubai%20Highlights">Choose trip</a></div></div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-4 package-item reveal" data-category="beach" data-price="72999" data-duration="6" data-search="maldives island beach ocean honeymoon">
+                        <article class="package-card package-listing-card">
+                            <div class="package-image-wrap"><img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=900&q=82" alt="Tropical island resort in the Maldives"><span class="package-badge">Ocean retreat</span><button class="package-favorite" type="button" aria-label="Save Maldives Ocean Retreat" aria-pressed="false"><i class="fa-regular fa-heart"></i></button></div>
+                            <div class="card-body"><div class="package-meta"><span><i class="fa-regular fa-clock me-1"></i>6 days / 5 nights</span><span class="badge text-bg-primary">Beach</span></div><h3 class="h4 fw-bold mt-3">Maldives Ocean Retreat</h3><p class="text-secondary">Turquoise lagoons, reef snorkeling and island relaxation.</p><details class="package-details"><summary>What's included</summary><p>5 nights island stay, breakfast and dinner, speedboat transfers and snorkeling trip.</p></details><div class="package-card-bottom"><div><small class="text-secondary">From / person</small><div class="package-price">₹72,999</div></div><a class="btn btn-primary" href="booking.html?package=Maldives%20Ocean%20Retreat">Choose trip</a></div></div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-4 package-item reveal" data-category="culture" data-price="49999" data-duration="5" data-search="istanbul turkey turkiye history culture city">
+                        <article class="package-card package-listing-card">
+                            <div class="package-image-wrap"><img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=900&q=82" alt="Istanbul mosque and city skyline"><span class="package-badge">Across continents</span><button class="package-favorite" type="button" aria-label="Save Istanbul Heritage Trail" aria-pressed="false"><i class="fa-regular fa-heart"></i></button></div>
+                            <div class="card-body"><div class="package-meta"><span><i class="fa-regular fa-clock me-1"></i>5 days / 4 nights</span><span class="badge text-bg-warning">Culture</span></div><h3 class="h4 fw-bold mt-3">Istanbul Heritage Trail</h3><p class="text-secondary">Historic landmarks, bustling bazaars and Bosphorus views.</p><details class="package-details"><summary>What's included</summary><p>4 nights stay, breakfast, old city guided walk and Bosphorus cruise.</p></details><div class="package-card-bottom"><div><small class="text-secondary">From / person</small><div class="package-price">₹49,999</div></div><a class="btn btn-primary" href="booking.html?package=Istanbul%20Heritage%20Trail">Choose trip</a></div></div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-4 package-item reveal" data-category="culture" data-price="22999" data-duration="4" data-search="jaipur rajasthan india palace heritage culture">
+                        <article class="package-card package-listing-card">
+                            <div class="package-image-wrap"><img src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=900&q=82" alt="Hawa Mahal palace in Jaipur"><span class="package-badge">Royal heritage</span><button class="package-favorite" type="button" aria-label="Save Jaipur Royal Weekend" aria-pressed="false"><i class="fa-regular fa-heart"></i></button></div>
+                            <div class="card-body"><div class="package-meta"><span><i class="fa-regular fa-clock me-1"></i>4 days / 3 nights</span><span class="badge text-bg-warning">Culture</span></div><h3 class="h4 fw-bold mt-3">Jaipur Royal Weekend</h3><p class="text-secondary">Palace architecture, colorful bazaars and Rajasthani cuisine.</p><details class="package-details"><summary>What's included</summary><p>3 nights heritage stay, breakfast, city transfers and a guided old city tour.</p></details><div class="package-card-bottom"><div><small class="text-secondary">From / person</small><div class="package-price">₹22,999</div></div><a class="btn btn-primary" href="booking.html?package=Jaipur%20Royal%20Weekend">Choose trip</a></div></div>
+                        </article>
+                    </div>
+                </div>
+                <div class="package-empty d-none text-center py-5" id="packageEmpty"><i class="fa-solid fa-map-location-dot fa-2x text-primary mb-3"></i><h3>No matching trips yet</h3><p class="text-secondary">Try another destination or clear your filters.</p></div>
+            </div>
+        </section>
+        <section class="pb-5"><div class="container"><div class="custom-trip-banner d-flex flex-column flex-lg-row justify-content-between align-items-lg-center gap-3"><div><span class="eyebrow text-white-50">YOUR TRIP, YOUR WAY</span><h2 class="h3 fw-bold text-white mt-2 mb-1">Have a different adventure in mind?</h2><p class="text-white-50 mb-0">Tell us what you love and we'll help shape a trip around you.</p></div><a href="booking.html" class="btn btn-warning px-4 py-3 flex-shrink-0">Plan a custom trip <i class="fa-solid fa-arrow-right ms-2"></i></a></div></div></section>
+    </main>
+    <footer class="site-footer"><div class="container"><div class="row g-4"><div class="col-lg-5"><h5 class="fw-bold"><span class="brand-mark"><i class="fa-solid fa-plane-departure"></i></span> ChaloChale</h5><p class="mt-3 pe-lg-5">Thoughtful journeys and memorable travel experiences, designed around you.</p><p class="footer-tagline mb-0"><i class="fa-solid fa-location-dot me-2"></i>Go somewhere that moves you.</p></div><div class="col-6 col-lg-2"><h5 class="fw-bold">Explore</h5><ul class="list-unstyled mt-3 footer-links"><li class="mb-2"><a href="destinations.html">Destinations</a></li><li class="mb-2"><a href="packages.html">Packages</a></li><li><a href="booking.html">Plan a trip</a></li></ul></div><div class="col-6 col-lg-2"><h5 class="fw-bold">Company</h5><ul class="list-unstyled mt-3 footer-links"><li class="mb-2"><a href="about.html">Our story</a></li><li><a href="contact.html">Contact</a></li></ul></div><div class="col-lg-3"><h5 class="fw-bold">Follow the journey</h5><p class="mt-3">Travel inspiration and places worth dreaming about.</p><nav class="footer-socials" aria-label="Follow ChaloChale on social media"><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a></nav></div></div><div class="footer-bottom d-flex flex-column flex-md-row justify-content-between gap-2"><small>&copy; 2026 ChaloChale. All rights reserved.</small><small>Made for memorable journeys <i class="fa-solid fa-heart footer-heart" aria-hidden="true"></i></small></div></div></footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
